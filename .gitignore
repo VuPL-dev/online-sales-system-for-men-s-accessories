@@ -1,0 +1,56 @@
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build outputs
+dist/
+build/
+*.d.ts
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+
+# Android
+.gradle/
+.android/
+android/local.properties
+
+# iOS
+ios/Pods/
+ios/Podfile.lock
+
+# Windows build
+windows/build/
+
+# Linux build
+linux/build/
+
+# macOS build
+macos/build/
+
+# Web build
+web/build/
+
+# Misc
+*.log
+*.iml
